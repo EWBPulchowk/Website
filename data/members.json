@@ -1,71 +1,70 @@
 {
     "teamMembers": [
       {
-        "name": "Narayan Adhikari",
-        "position": "President",
-        "image": "/images/team2/Narayan_Adhikari_President.jpg",
-        "filename": "Narayan_President.jpeg"
-      },
-      {
-        "name": "Rittika Parajuli",
-        "position": "Vice President",
-        "image": "/images/team2/Rittika_Parajuli_Vice_President.jpeg",
-        "filename": "Rittika_Vice_President"
-      },
-      {
         "name": "Kaushal Ghimire",
-        "position": "Secretary",
-        "image": "/images/team2/Kaushal_Ghimire_Secretary.jpg",
-        "filename": "Kaushal_Secretary.jpeg"
+        "position": "President",
+        "image": "/images/team2/President_Kaushal_Ghimire.jpg",
+        "filename": "Kaushal_President.jpeg"
       },
       {
         "name": "Prakriti Pandey",
-        "position": "Vice-Secretary",
-        "image": "/images/team2/Prakriti_Pandey_Vice_Secretary.jpg",
-        "filename": "Prakriti_Pandey_Vice-Secretary.jpeg"
-      },
-      {
-        "name": "Kopila Pant",
-        "position": "Finance Coordinator",
-        "image": "/images/team2/Kopila_Pant_Finance_Coordinator.jpg",
-        "filename": "Kopila_Finance_Coordinator"
-      },
-      {
-        "name": "Shreyam Regmi",
-        "position": "Technical Lead",
-        "image": "/images/team2/Shreyam_Regmi_Technical_Lead.jpg",
-        "filename": "Aayush_Technical"
-      },
-
-      {
-        "name": "Pawan Niroula",
-        "position": "Research and Project Coordinator",
-        "image": "/images/team2/Pawan_Niroula_Research_and_Project_Coordinator.jpg",
-        "filename": "Reyan_ProjectCoordinator.jpg"
-      },
-      {
-        "name": "Peshal Kumar Shrestha",
-        "position": "Outreach Manager",
-        "image": "/images/team2/Peshal_Kumar_Shrestha_Outreach_Manager.jpg",
-        "filename": "Riya_outreach_manager"
-      },
-      {
-        "name": "Rakshyak Dhakal",
-        "position": "Event Manager",
-        "image": "/images/team2/Rakshyak_Dhakal_Event Manager.jpg",
-        "filename": "Aastha_Event Manager"
-      },
-      {
-        "name": "Ashika Budhathoki",
-        "position": "Social Media and PR Coordinator",
-        "image": "/images/team2/Ashika_Budhathoki_Social_Media_and_PR_coordinator.jpg",
-        "filename": "Jeevan Acharya.jpg"
+        "position": "Vice President",
+        "image": "/images/team2/Vice_President_Prakriti_Pandey.jpg",
+        "filename": "Prakriti_Vice_President.jpeg"
       },
       {
         "name": "Pragyan Neupane",
+        "position": "Secretary",
+        "image": "/images/team2/Secretary_Pragyan_Neupane.jpg",
+        "filename": "Pragyan_Secretary.jpeg"
+      },
+      {
+        "name": "Ambika Shrestha",
+        "position": "Vice Secretary",
+        "image": "/images/team2/Vice_Secretary_Ambika_Shrestha.jpg",
+        "filename": "Ambika_Shrestha_Vice-Secretary.jpeg"
+      },
+      {
+        "name": "Rohit Devkota",
         "position": "Creative Lead",
-        "image": "/images/team2/Pragyan_Neupane_Creative_Lead.jpg",
-        "filename": "Diwas_Executive Member.jpg"
+        "image": "/images/team2/Creative_Lead_Rohit_Devkota.jpg",
+        "filename": "Rohit_Devkota_Creative_Lead.jpeg"
+      },
+      {
+        "name": "Manjil Poudel",
+        "position": "Technical Lead",
+        "image": "/images/team2/Technical_lead_Manjil_Poudel.jpg",
+        "filename": "Manjil_Poudel_Technical_Lead.jpeg"
+      },
+      {
+        "name": "Biraj Bhusal",
+        "position": "Technical Lead",
+        "image": "/images/team2/Technical_lead_Biraj_Bhusal.jpg",
+        "filename": "Biraj_Bhusal_Technical_Lead.jpeg"
+      },
+      {
+        "name": "Sushil Kandel",
+        "position": "Research Coordinator",
+        "image": "/images/team2/Research_Coordinator_Sushil_Kandel.jpg",
+        "filename": "Sushil_Kandel_Research_Coordinator.jpeg"
+      },
+      {
+        "name": "Amulya Shrestha",
+        "position": "Project Coordinator",
+        "image": "images/team2/Project_Coordinator_Amulya_Shrestha.jpg",
+        "filename": "Amulya_Shrestha_Project_Coordinator.jpeg"
+      },
+      {
+        "name": "Anmol Shrestha",
+        "position": "Outreach and Event Coordinator",
+        "image": "/images/team2/Outreach & Event Coordinator_Anmol_Shrestha.jpg",
+        "filename": "Anmol_Shrestha_Outreach_and_Event Coordinator.jpeg"
+      },
+      {
+        "name": "Rhea Maharjan",
+        "position": "Social Media and PR Coordinator",
+        "image": "/images/team2/Social media and pr rhea maharjan.jpg",
+        "filename": "Rhea_Maharjan_Social_Media_and_PR_coordinator.jpeg"
       }
     ]
   }
