@@ -59,10 +59,10 @@ export default function ContactPage() {
                     Phone
                   </h3>
                   <a
-                    href="tel:+9779867331247"
+                    href="tel:+9779863592891"
                     className="text-gray-700 text-base hover:text-blue-600 transition-colors font-medium"
                   >
-                    +977 986-7331247
+                    +977 986-3592891
                   </a>
                   <p className="text-gray-500 text-sm mt-1">
                     Available Mon-Fri, 9AM-5PM
