@@ -227,7 +227,7 @@ export default function Questions() {
           <option value="Research_Team" disabled={team2 === "Research_Team"}>
            Research Team
           </option>
-          <option value="Creative_Team" disabled={team2 === "Project_Team"}>
+          <option value="Creative_Team" disabled={team2 === "Creative_Team"}>
             Creative Team
           </option>
         </select>
