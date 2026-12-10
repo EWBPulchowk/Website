@@ -1,3 +1,6 @@
+//ewb_db_user
+//b3VgEQkC7RkVjR5o
+//mongodb+srv://ewb_db_user:<db_password>@cluster0.tph0f9f.mongodb.net/
 import { NextRequest, NextResponse } from "next/server";
 import clientPromise from "@/lib/mongodb";
 
