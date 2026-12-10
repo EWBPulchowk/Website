@@ -199,7 +199,6 @@ export default function Questions() {
         />
 
         <input
-          required
           placeholder="Enter your LinkedIn URL"
           value={linkedIn}
           onChange={e => setLinkedIn(e.target.value)}
