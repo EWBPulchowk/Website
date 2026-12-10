@@ -114,7 +114,7 @@ export default function Questions() {
       router.push("/form-success");
     } catch {
       alert("Failed to submit form.");
-      setSubmitting(false); // re-enable button on error
+      setSubmitting(true); // re-enable button on error
     }
   };
 
@@ -134,10 +134,10 @@ export default function Questions() {
         General Members Application
       </h1>
 
-      {/* Info Message */}
+      {/* Info Message
       <p className="text-center text-red-600 font-semibold mb-6">
         We currently stopped accepting general members applications, but if you are still interested, email us at <a href="mailto:ewb@pcampus.edu.np" className="underline">ewb@pcampus.edu.np</a>.
-      </p>
+      </p> */}
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-6">
         {/* BASIC INFO */}
@@ -214,21 +214,21 @@ export default function Questions() {
           className="border-2 border-[#295393] rounded-lg px-4 py-2"
         >
           <option value="">Select Priority 1</option>
-          <option value="Project_and_Research_Team">
-            Project and Research Team
+          <option value="Project_Team" disabled={team2 === "Project_Team"}>
+            Project Team
           </option>
-          <option value="Outreach_Management_Team">
-            Outreach Management Team
-          </option>
-          <option value="Event_Management_Team">Event Management Team</option>
-          <option value="Social_Media_and_PR_Team">
+          <option value="Outreach_and_Event_Management_Team" disabled={team2 === "Outreach_and_Event_Management_Team"}>
+            Outreach and Event Management Team</option>
+          <option value="Social_Media_and_PR_Team" disabled={team2 === "Social_Media_and_PR_Team"}>
             Social Media and PR Team
           </option>
-          <option value="Technical_Team">Technical Team</option>
-          <option value="Finance_Coordinator_Team">
-            Finance Coordinator Team
+          <option value="Technical_Team" disabled={team2 === "Technical_Team"}>
+            Technical Team
+            </option>
+          <option value="Research_Team" disabled={team2 === "Research_Team"}>
+           Research Team
           </option>
-          <option value="Creative_Team">
+          <option value="Creative_Team" disabled={team2 === "Project_Team"}>
             Creative Team
           </option>
         </select>
@@ -242,22 +242,16 @@ export default function Questions() {
           <option value="">Select Priority 2</option>
           <option value="None">None</option>
           <option
-            value="Project_and_Research_Team"
-            disabled={team1 === "Project_and_Research_Team"}
+            value="Project_Team"
+            disabled={team1 === "Project_Team"}
           >
-            Project and Research Team
+            Project Team
           </option>
           <option
-            value="Outreach_Management_Team"
-            disabled={team1 === "Outreach_Management_Team"}
+            value="Outreach_and_Event_Management_Team"
+            disabled={team1 === "Outreach_and_Event_Management_Team"}
           >
-            Outreach Management Team
-          </option>
-          <option
-            value="Event_Management_Team"
-            disabled={team1 === "Event_Management_Team"}
-          >
-            Event Management Team
+            Outreach and Event Management Team
           </option>
           <option
             value="Social_Media_and_PR_Team"
@@ -272,10 +266,10 @@ export default function Questions() {
             Technical Team
           </option>
           <option
-            value="Finance_Coordinator_Team"
-            disabled={team1 === "Finance_Coordinator_Team"}
+            value="Research_Team"
+            disabled={team1 === "Research_Team"}
           >
-            Finance Coordinator Team
+            Research Team
           </option>
           <option
             value="Creative_Team"
