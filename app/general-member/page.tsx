@@ -134,7 +134,6 @@ export default function Questions() {
         General Members Application
       </h1>
 
-      //Document link
       <p className="text-center text-gray-700 mb-6">
       Read this before filling the application:{" "}
         <a 
