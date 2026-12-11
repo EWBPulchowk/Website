@@ -134,6 +134,19 @@ export default function Questions() {
         General Members Application
       </h1>
 
+      //Document link
+      <p className="text-center text-gray-700 mb-6">
+      Read this before filling the application:{" "}
+        <a 
+          href="https://docs.google.com/document/d/1q2x2Td6jaK2v-_L6rIlIZlp0OhRZPf7KCy637QKZcVE/edit?usp=sharing" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="text-[#295393] font-semibold underline hover:text-blue-800"
+        >
+      Read
+    </a>
+  </p>
+
       {/* Info Message
       <p className="text-center text-red-600 font-semibold mb-6">
         We currently stopped accepting general members applications, but if you are still interested, email us at <a href="mailto:ewb@pcampus.edu.np" className="underline">ewb@pcampus.edu.np</a>.
