@@ -142,7 +142,7 @@ export default function Questions() {
           rel="noopener noreferrer" 
           className="text-[#295393] font-semibold underline hover:text-blue-800"
         >
-      Read
+      Click me!
     </a>
   </p>
 
