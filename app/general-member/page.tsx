@@ -239,7 +239,6 @@ export default function Questions() {
           className="border-2 border-[#295393] rounded-lg px-4 py-2"
         >
           <option value="">Select Priority 2</option>
-          <option value="None">None</option>
           <option
             value="Project_Team"
             disabled={team1 === "Project_Team"}
