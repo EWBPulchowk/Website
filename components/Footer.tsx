@@ -3,15 +3,25 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import EWBLogo from "@/public/EWB Logo.svg";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1B2431] text-gray-300">
+    // <footer className="bg-[#E8EEF7] text-gray-300">
+    <footer className="border-t border-slate-300 bg-slate-200 text-slate-800">
       <div className="mx-auto max-w-7xl px-6 py-12 grid gap-12 md:grid-cols-3">
         {/* --- Brand ---------------------------------------------------- */}
         <div className="flex flex-col items-start">
+          {/* <Link href="/" aria-label="Home" className="rounded-lg bg-white p-3">
+          <Image
+          src={EWBLogo}
+          alt="Engineers Without Borders Logo"
+          width={140}
+          height={140}
+          priority
+      /> */}
+{/* </Link> */}
           <Link href="/" aria-label="Home">
             <Image
               src={EWBLogo}
@@ -20,12 +30,12 @@ export default function Footer() {
               height={140}
               priority
             />
-          </Link>
+          </Link> 
         </div>
 
         {/* --- Quick Links --------------------------------------------- */}
         <div>
-          <h3 className="mb-4 text-lg font-semibold text-white">QUICK LINKS</h3>
+          <h3 className="mb-4 text-lg font-semibold text-black">QUICK LINKS</h3>
           <ul className="space-y-2">
             {[
               { href: "/", label: "Home" },
@@ -35,7 +45,7 @@ export default function Footer() {
               <li key={href}>
                 <Link
                   href={href}
-                  className="transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
+                  className="transition-colors hover:text-[#295393] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
                 >
                   {label}
                 </Link>
@@ -46,21 +56,21 @@ export default function Footer() {
 
         {/* --- Contact Us --------------------------------------------- */}
         <div>
-          <h3 className="mb-4 text-lg font-semibold text-white">CONTACT US</h3>
+          <h3 className="mb-4 text-lg font-semibold text-black">CONTACT US</h3>
           <ul className="space-y-3">
-            <li>
+            {/* <li>
               <a
                 href="tel:+9779863592891"
-                className="flex items-center gap-2 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
+                className="flex items-center gap-2 transition-colors hover:text-[#295393] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
               >
                 <Phone className="h-4 w-4 shrink-0" />
                 +977 986-3592891
               </a>
-            </li>
+            </li> */}
             <li>
               <a
                 href="mailto:ewbpulchowk@gmail.com"
-                className="flex items-center gap-2 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
+                className="flex items-center gap-2 transition-colors hover:text-[#295393] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
               >
                 <Mail className="h-4 w-4 shrink-0" />
                 ewb@pcampus.edu.np
@@ -71,7 +81,7 @@ export default function Footer() {
                 href="https://maps.app.goo.gl/pzf8cnb1rrpJNoNm8"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
+                className="flex items-center gap-2 transition-colors hover:text-[#295393] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
               >
                 <MapPin className="h-4 w-4 shrink-0" />
                 Pulchowk Campus, Lalitpur
