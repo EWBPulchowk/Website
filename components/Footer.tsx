@@ -3,7 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import EWBLogo from "@/public/EWB Logo.svg";
 
 export default function Footer() {
@@ -48,7 +48,7 @@ export default function Footer() {
         <div>
           <h3 className="mb-4 text-lg font-semibold text-white">CONTACT US</h3>
           <ul className="space-y-3">
-            <li>
+            {/* <li>
               <a
                 href="tel:+9779863592891"
                 className="flex items-center gap-2 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-600"
@@ -56,7 +56,7 @@ export default function Footer() {
                 <Phone className="h-4 w-4 shrink-0" />
                 +977 986-3592891
               </a>
-            </li>
+            </li> */}
             <li>
               <a
                 href="mailto:ewbpulchowk@gmail.com"
