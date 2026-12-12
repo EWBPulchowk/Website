@@ -49,26 +49,7 @@ export default function ContactPage() {
             </div>
 
             <div className="space-y-6">
-              {/* Phone */}
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
-                  <Phone className="w-5 h-5 text-blue-600" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-1 text-base">
-                    Phone
-                  </h3>
-                  <a
-                    href="tel:+9779863592891"
-                    className="text-gray-700 text-base hover:text-blue-600 transition-colors font-medium"
-                  >
-                    +977 986-3592891
-                  </a>
-                  <p className="text-gray-500 text-sm mt-1">
-                    Available Mon-Fri, 9AM-5PM
-                  </p>
-                </div>
-              </div>
+              
 
               {/* Email */}
               <div className="flex items-start space-x-4">
