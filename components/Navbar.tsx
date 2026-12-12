@@ -50,6 +50,15 @@ export function Navbar() {
 
           <NavigationMenuItem>
             <NavigationMenuLink
+              href="/about"
+              className={`${navigationMenuTriggerStyle()} font-bold text-md text-[#295393] hover:bg-[#295393] hover:text-white rounded-md px-3 py-2 transition-colors duration-200`}
+            >
+              About Us
+            </NavigationMenuLink>
+          </NavigationMenuItem>
+
+          <NavigationMenuItem>
+            <NavigationMenuLink
               href="/projects"
               className={`${navigationMenuTriggerStyle()} font-bold text-md text-[#295393] hover:bg-[#295393] hover:text-white rounded-md px-3 py-2 transition-colors duration-200`}
             >
@@ -57,14 +66,6 @@ export function Navbar() {
             </NavigationMenuLink>
           </NavigationMenuItem>
 
-          <NavigationMenuItem>
-            <NavigationMenuLink
-              href="/about"
-              className={`${navigationMenuTriggerStyle()} font-bold text-md text-[#295393] hover:bg-[#295393] hover:text-white rounded-md px-3 py-2 transition-colors duration-200`}
-            >
-              About Us
-            </NavigationMenuLink>
-          </NavigationMenuItem>
 
           <NavigationMenuItem>
             <NavigationMenuLink
