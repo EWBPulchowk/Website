@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import * as Avatar from "@radix-ui/react-avatar";
 import pastData from "@/data/past_executives.json";
@@ -84,15 +82,7 @@ export default function PastExecutivesPage() {
         </section>
       ))}
 
-      <div className="py-12 text-center">
-        <Link
-          href="/about"
-          className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Back to Current Team
-        </Link>
-      </div>
+      
     </div>
   );
 }
