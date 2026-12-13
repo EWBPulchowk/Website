@@ -1,6 +1,8 @@
 "use client"
 import * as Avatar from "@radix-ui/react-avatar"
 import teamData from "@/data/members.json"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 
 export default function AboutPage() {
   const featuredTeam = teamData.teamMembers;
@@ -54,7 +56,17 @@ export default function AboutPage() {
                 <h3 className="text-lg font-semibold text-gray-900">{member.name}</h3>
                 <p className="text-sm text-gray-600">{member.position}</p>
               </div>
-            ))}
+                        ))}
+          </div>
+
+          <div className="flex justify-center mt-12">
+            <Link
+              href="/past_executives"
+              className="inline-flex w-80 max-w-full items-center justify-center whitespace-nowrap px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors"
+            >
+              Meet Our Past Committee
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Link>
           </div>
         </div>
       </section>

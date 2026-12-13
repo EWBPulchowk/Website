@@ -1,0 +1,59 @@
+{
+  "years": [
+    {
+      "label": "2025/26",
+      "slug": "2025-26",
+      "members": [
+        { "name": "Narayan Adhikari", "position": "President", "image": "/past_executives/2025-26/narayan-adhikari.jpg" },
+        { "name": "Rittika Parajuli", "position": "Vice President", "image": "/past_executives/2025-26/rittika-parajuli.jpeg" },
+        { "name": "Kaushal Ghimire", "position": "Secretary", "image": "/past_executives/2025-26/kaushal-ghimire.jpg" },
+        { "name": "Prakriti Pandey", "position": "Secretary", "image": "/past_executives/2025-26/prakriti-pandey.jpg" },
+        { "name": "Shreyam Regmi", "position": "Technical Lead", "image": "/past_executives/2025-26/shreyam-regmi.jpg" },
+        { "name": "Kopila Pant", "position": "Finance Coordinator", "image": "/past_executives/2025-26/kopila-pant.jpg" },
+        { "name": "Pragyan Neupane", "position": "Lead", "image": "/past_executives/2025-26/pragyan-neupane.png" },
+        { "name": "Ashika Budhathoki", "position": "Coordinator", "image": "/past_executives/2025-26/ashika-budhathoki.jpg" },
+        { "name": "Pawan Niroula", "position": "Coordinator", "image": "/past_executives/2025-26/pawan-niroula.jpg" },
+        { "name": "Peshal Kumar Shrestha", "position": "Manager", "image": "/past_executives/2025-26/peshal-kumar-shrestha.jpg" },
+        { "name": "Rakshyak Dhakal", "position": "Manager", "image": "/past_executives/2025-26/rakshyak-dhakal.jpg" }
+      ]
+    },
+    {
+      "label": "2024/25",
+      "slug": "2024-25",
+      "members": [
+        { "name": "Bibek", "position": "President", "image": "/past_executives/2024-25/bibek.jpeg" },
+        { "name": "Niharika", "position": "Vice President", "image": "/past_executives/2024-25/niharika.jpg" },
+        { "name": "Arpit", "position": "VP and Communication", "image": "/past_executives/2024-25/arpit.png" },
+        { "name": "Narayan", "position": "Secretary", "image": "/past_executives/2024-25/narayan.jpeg" },
+        { "name": "Chiranjivee", "position": "Vice-Secretary", "image": "/past_executives/2024-25/chiranjivee.jpeg" },
+        { "name": "Ashesh", "position": "Research Coordinator", "image": "/past_executives/2024-25/ashesh.jpg" },
+        { "name": "Reyan", "position": "Project Coordinator", "image": "/past_executives/2024-25/reyan.jpg" },
+        { "name": "Prabesh", "position": "Human Resource", "image": "/past_executives/2024-25/prabesh.jpg" },
+        { "name": "Riya", "position": "Outreach Manager", "image": "/past_executives/2024-25/riya.jpg" },
+        { "name": "Aastha", "position": "Event Manager", "image": "/past_executives/2024-25/aastha.jpg" },
+        { "name": "Jeevan Acharya", "position": "", "image": "/past_executives/2024-25/jeevan-acharya.jpg" },
+        { "name": "Diwas", "position": "Executive Member", "image": "/past_executives/2024-25/diwas.jpg" },
+        { "name": "Ishan", "position": "Executive Member", "image": "/past_executives/2024-25/ishan.jpeg" },
+        { "name": "Ishwor", "position": "Executive Member", "image": "/past_executives/2024-25/ishwor.webp" },
+        { "name": "Ojashwi", "position": "Executive Member", "image": "/past_executives/2024-25/ojashwi.jpg" },
+        { "name": "", "position": "Executive Member", "image": "/past_executives/2024-25/executive-member.jpg" }
+      ]
+    },
+
+    {
+      "label": "2023/24",
+      "slug": "2023-24",
+      "members": [
+        { "name": "Santosh Bhandari", "position": "President", "image": "" },
+        { "name": "Smarica Kharel", "position": "Vice President", "image": "" },
+        { "name": "Prashant Sharma", "position": "Secretary", "image": "" },
+        { "name": "Ishan Banjara", "position": "Treasurer", "image": "" },
+        { "name": "Saugat Baral", "position": "Event Manager", "image": "" },
+        { "name": "Shuvangi Adhikari", "position": "Outreach Manager", "image": "" },
+        { "name": "Smriti Dahal", "position": "Research Manager", "image": "" },
+        { "name": "Sujal Koirala", "position": "Executive Member", "image": "" },
+        { "name": "Uday Raj Kafle", "position": "Executive Member", "image": "" }
+   ]
+    }
+  ]
+}

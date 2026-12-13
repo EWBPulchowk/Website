@@ -59,14 +59,23 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="text-center">
+                    <div className="flex flex-col items-center gap-4">
+                      <div className="flex flex-col items-center gap-4">
             <Link
               href="/about"
-              className="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors"
+              className="inline-flex w-80 max-w-full items-center justify-center whitespace-nowrap px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors"
             >
               View Full Team
               <ArrowRight className="w-4 h-4 ml-2" />
             </Link>
+            <Link
+              href="/past_executives"
+              className="inline-flex w-80 max-w-full items-center justify-center whitespace-nowrap px-6 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors"
+            >
+              Meet Our Past Committee
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Link>
+          </div>
           </div>
         </div>
       </section>
